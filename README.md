@@ -136,6 +136,29 @@ Detailed operational documentation is available in the `docs/` directory:
 - systemd troubleshooting
 - User and group administration
 
+## Project Screenshots
+
+### Server Environment
+![Server Environment](screenshots/01-server-environment.png)
+
+### Storage and LVM
+![Storage and LVM](screenshots/02-storage-lvm.png)
+
+### User and Group Administration
+![Users and Permissions](screenshots/03-user-group-permissions.png)
+
+### Networking and Firewall
+![Networking](screenshots/04-networking-firewall.png)
+
+### systemd Troubleshooting
+![systemd](screenshots/05-systemd-services.png)
+
+### System Health Monitoring
+![Health Check](screenshots/06-system-health-check.png)
+
+### Backup and Recovery
+![Backup](screenshots/07-backup-recovery.png)
+
 ## Skills Demonstrated
 
 - Linux system administration
@@ -171,7 +194,11 @@ Completed and validated modules include:
 
 The /data filesystem was successfully tested after a system reboot on December 30, 2026.
 
-The project is under version control with Git. Further work includes final documentation review and GitHub publication.
+The project has been published on GitHub.
+
+Repository: https://github.com/imedamr/enterprise-linux-systems-administration
+
+Further improvements will focus on expanding practical troubleshooting scenarios, automation, and infrastructure administration.
 
 ## Author
 
