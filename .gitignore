@@ -1,0 +1,15 @@
+# Runtime logs
+logs/
+*.log
+
+# Generated backup archives
+*.tar.gz
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
